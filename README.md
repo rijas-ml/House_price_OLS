@@ -14,7 +14,7 @@ A simple linear regression project using the Bengaluru housing dataset to predic
 - Jupyter Notebook
 
 ---> Results
- ***  R² : 0.39  
- ***  MAE :  43.76  
- ***  RMSE :119.87  
- *** Key predictors: "total_sqft", "bath"
+   R² : 0.39  
+   MAE :  43.76  
+   RMSE :119.87  
+   Key predictors: "total_sqft", "bath"
